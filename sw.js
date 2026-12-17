@@ -1,6 +1,6 @@
 // Jotly offline support: keeps the app's own files on the phone so it opens without internet.
 // Your transactions are not stored here; they live in the app's storage on this phone.
-const CACHE = 'jotly-v1';
+const CACHE = 'jotly-v2';
 const FILES = [
   './',
   'index.html',
